@@ -1,0 +1,15 @@
+{
+  "totalMoves": 0,
+  "players": {},
+  "log": [],
+  "shipped": [],
+  "board": {
+    "release": 1,
+    "codename": "app.jsx",
+    "hidden": "NEEuNEQuNEUuNUQuM0YuNUI=",
+    "revealed": {},
+    "contributors": [],
+    "tests": 0,
+    "started": "2026-12-13"
+  }
+}
