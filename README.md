@@ -242,23 +242,6 @@ Built **[Bolo Register](https://github.com/Van5hdeep/bolo)**, a voice-first ante
 </tr>
 </table>
 
-<!-- ═══════════════════════════════ ARENA ═══════════════════════════════ -->
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Video%20Game.png" width="34" alt="game"/> Dev Combat: This Week's Fight
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Van5hdeep/Van5hdeep/arena/dev-combat.svg" width="100%" alt="Dev Combat: three pixel-art fighters powered by my GitHub activity this week"/>
-</p>
-
-<p align="center"><sub>A live, fighting-game take on my weekly dev activity. Every fighter's power comes from real GitHub data, refreshed every 6 hours.</sub></p>
-
-| Fighter | Element | Powered by | Special move |
-|:--|:--|:--|:--|
-| 🔥 **EMBER** | Fire | Commits in the last 7 days + current contribution streak | **Commit Inferno**: more commits, bigger flames |
-| ❄️ **FROST** | Ice | Issues closed + pull requests opened and merged | **Bug Freeze**: every closed issue is a frozen bug |
-| ⚡ **VOLT** | Lightning | Deployments (Vercel) + releases shipped | **Deploy Strike**: one bolt per ship |
-
-<sub>The fighter closest to their weekly goal is crowned ★ Fighter of the Week. ▲▼ compare with the previous 7 days. Source: [`arena/generate.js`](arena/generate.js).</sub>
-
 <!-- ═══════════════════════════════ STATS ═══════════════════════════════ -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="34" alt="chart"/> GitHub Analytics
 
