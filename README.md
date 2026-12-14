@@ -242,6 +242,13 @@ Built **[Bolo Register](https://github.com/Van5hdeep/bolo)**, a voice-first ante
 </tr>
 </table>
 
+<!-- ═══════════════════════════════ DEV GIF ═══════════════════════════════ -->
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="380" alt="developer coding late at night under a desk lamp"/>
+  <br/>
+  <sub><code>while (alive) { learn(); build(); ship(); }</code></sub>
+</p>
+
 <!-- ═══════════════════════════════ STATS ═══════════════════════════════ -->
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="34" alt="chart"/> GitHub Analytics
 
